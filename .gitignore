@@ -1,0 +1,6 @@
+oraculo-src/
+.m2/
+*.log
+__pycache__/
+prova/hosts-offline.txt
+prova/resultado/corpus-com-rede.json
