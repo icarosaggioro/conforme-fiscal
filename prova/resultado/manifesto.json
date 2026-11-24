@@ -1,0 +1,16 @@
+{
+ "origem": "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular",
+ "commit": "f1eebd7ce3157423b1a6aaca7dc1d6c3395452c4",
+ "versao": {
+  "ambiente": "offline",
+  "dataVersaoDb": "2026-11-09",
+  "descricaoVersaoApp": "1.7.2",
+  "descricaoVersaoDb": "Nova tabela de Classificações Tributárias (IT 2025.002 v.1.71), publicada em 30/10/2026.",
+  "versaoApp": "1.7.2",
+  "versaoDb": "V0073"
+ },
+ "casos": 22,
+ "sha256_corpus": "dac2f6ed5c0c0705b9082871cbe4b6e989809e4e82ffd0bd189def3bcef8f073",
+ "sha256_banco_local": "cf6036dc330376a13b2ac717ff3dd4020ada56c188b8ad40491db547ed2efe10",
+ "sha256_jar_local": "16503995352ac66aa9050ca1eb109016281b4b944e07c82bfe851f2444db6f9e"
+}
