@@ -1,6 +1,30 @@
+# Reference calculator and its build cache (run locally, never committed)
 oraculo-src/
 .m2/
-*.log
-__pycache__/
 prova/hosts-offline.txt
 prova/resultado/corpus-com-rede.json
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+
+# Node / TypeScript
+node_modules/
+
+# Build and coverage output
+build/
+dist/
+coverage/
+htmlcov/
+.coverage
+.coverage.*
