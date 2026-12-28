@@ -1,6 +1,6 @@
 # Third-party material
 
-The answers in `prova/resultado/corpus.json` were produced by, and one input case was copied from the documentation of, [calculadora-rtc-regime-regular](https://github.com/ReceitaFederal/calculadora-rtc-regime-regular) (Receita Federal do Brasil), under this license:
+The answers in `prova/resultado/` were produced by, and one input case was copied from the documentation of, [calculadora-rtc-regime-regular](https://github.com/ReceitaFederal/calculadora-rtc-regime-regular) (Receita Federal do Brasil), under this license:
 
 ```text
 MIT License

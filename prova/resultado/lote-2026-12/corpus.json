@@ -1,0 +1,2993 @@
+{
+ "2026_base_15.00": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 15.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "15.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.02"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.02",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.14"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 15,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 15,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 15,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "15.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.02"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.02",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.14",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "red60_2027_cbs_8.87": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": null,
+     "cst": "200",
+     "cClassTrib": "200028",
+     "baseCalculo": 1200.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.87,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     },
+     "nbs": "122011200"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULO_SIMULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "200",
+       "cClassTrib": "200028",
+       "gIBSCBS": {
+        "vBC": "1200.00",
+        "gIBSUF": {
+         "pIBSUF": "0.05",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.02"
+         },
+         "vIBSUF": "0.24"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.05",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.02"
+         },
+         "vIBSMun": "0.24"
+        },
+        "vIBS": "0.48",
+        "gCBS": {
+         "pCBS": "8.87",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "3.548"
+         },
+         "vCBS": "42.58"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 8,87%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+        "ibsUF": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+        "ibsMun": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "1200.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.24"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.24"
+       },
+       "vIBS": "0.48",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "42.58",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "fuso_2026_fim_-04": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-12-31T23:30:00-04:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "100.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.10"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.10",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.90"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "100.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.10"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.10",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.90",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "fuso_2027_inicio_-02": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-01-01T00:30:00-02:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULO_SIMULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "100.00",
+        "gIBSUF": {
+         "pIBSUF": "0.05",
+         "vIBSUF": "0.05"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.05",
+         "vIBSMun": "0.05"
+        },
+        "vIBS": "0.10",
+        "gCBS": {
+         "pCBS": "8.80",
+         "vCBS": "8.80"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 8,80%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,05%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,05%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "100.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.05"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.05"
+       },
+       "vIBS": "0.10",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "8.80",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2026_arroz_200003": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "10063021",
+     "cst": "200",
+     "cClassTrib": "200003",
+     "baseCalculo": 100.0,
+     "quantidade": 20,
+     "unidade": "KG"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "200",
+       "cClassTrib": "200003",
+       "gIBSCBS": {
+        "vBC": "100.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "gRed": {
+          "pRedAliq": "100.00",
+          "pAliqEfet": "0.00"
+         },
+         "vIBSUF": "0.00"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "gRed": {
+          "pRedAliq": "100.00",
+          "pAliqEfet": "0.00"
+         },
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.00",
+        "gCBS": {
+         "pCBS": "0.90",
+         "gRed": {
+          "pRedAliq": "100.00",
+          "pAliqEfet": "0.00"
+         },
+         "vCBS": "0.00"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em Art. 125, tributada conforme Alíquota zero. A base de cálculo utilizada é de R$ 100,00, com alíquota de zero.",
+        "ibsUF": "Operação de consumo com enquadramento legal em Art. 125, tributada conforme Alíquota zero. A base de cálculo utilizada é de R$ 100,00, com alíquota de zero.",
+        "ibsMun": "Operação de consumo com enquadramento legal em Art. 125, tributada conforme Alíquota zero. A base de cálculo utilizada é de R$ 100,00, com alíquota de zero."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "100.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.00"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.00",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.00",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2026_red60": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": null,
+     "cst": "200",
+     "cClassTrib": "200028",
+     "baseCalculo": 1200.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "nbs": "122011200"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "200",
+       "cClassTrib": "200028",
+       "gIBSCBS": {
+        "vBC": "1200.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.04"
+         },
+         "vIBSUF": "0.48"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.00"
+         },
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.48",
+        "gCBS": {
+         "pCBS": "0.90",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.36"
+         },
+         "vCBS": "4.32"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 0,90%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+        "ibsUF": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 0,10%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+        "ibsMun": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 0,00%, sendo que esse regime define uma redução de 60,00% na alíquota."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "1200.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.48"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.48",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "4.32",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2026_ncm_nao_vinculada": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "02013000",
+     "cst": "200",
+     "cClassTrib": "200035",
+     "baseCalculo": 80.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-011",
+       "title": "NCM não vinculada",
+       "code": "REG-011",
+       "pointer": "#/itens/0/ncm",
+       "detail": "NCM de código 02013000 não vinculada à Classificação Tributária de código 200035 (CBS e IBS)"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "erro_2027_base_negativa": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": -1.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=VAL-013",
+       "title": "Valor deve ser positivo ou zero",
+       "code": "VAL-013",
+       "pointer": "#/itens/0/baseCalculo",
+       "detail": "Campo 'baseCalculo' deve ser maior ou igual a 0, recebido: '-1.0'"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "erro_2027_ncm_inexistente": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "99999999",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-002",
+       "title": "NCM não encontrada",
+       "code": "REG-002",
+       "pointer": "#/itens/0/ncm",
+       "detail": "NCM de código 99999999 não encontrada para a data 2027-03-10"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "erro_2027_cst_invalido": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "999",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-004",
+       "title": "Situação tributária não encontrada",
+       "code": "REG-004",
+       "pointer": "#/itens/0/cst",
+       "detail": "Situação tributária (CST) não encontrada para código 999 e data 2027-03-10 (CBS e IBS)"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2025_fim": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2025-12-31T12:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-004",
+       "title": "Situação tributária não encontrada",
+       "code": "REG-004",
+       "pointer": "#/itens/0/cst",
+       "detail": "Situação tributária (CST) não encontrada para código 000 e data 2025-12-31 (CBS e IBS)"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2026_inicio": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-01-01T00:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "100.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.10"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.10",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.90"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "100.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.10"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.10",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.90",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2028_com_nominais": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2028-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULO_SIMULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "100.00",
+        "gIBSUF": {
+         "pIBSUF": "0.05",
+         "vIBSUF": "0.05"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.05",
+         "vIBSMun": "0.05"
+        },
+        "vIBS": "0.10",
+        "gCBS": {
+         "pCBS": "8.80",
+         "vCBS": "8.80"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 8,80%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,05%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,05%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "100.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.05"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.05"
+       },
+       "vIBS": "0.10",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "8.80",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2028_sem_nominais": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2028-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-037",
+       "title": "Alíquotas nominais não informadas",
+       "code": "REG-037",
+       "pointer": "#/itens/0/aliquotasNominais",
+       "detail": "As alíquotas nominais (os três campos cbs, ibsEstadual e ibsMunicipal) devem ser informadas para operações com fato gerador a partir de 01/01/2027"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2026_itens_5_e_14": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 5.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    },
+    {
+     "numero": 2,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 14.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "5.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.00"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.00",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.04"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 5,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 5,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 5,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    },
+    {
+     "nObj": 2,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "14.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.01"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.01",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.13"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "19.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.01"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.01",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.17",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2027_red60_e_12": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": null,
+     "cst": "200",
+     "cClassTrib": "200028",
+     "baseCalculo": 1200.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     },
+     "nbs": "122011200"
+    },
+    {
+     "numero": 2,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 12.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULO_SIMULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "200",
+       "cClassTrib": "200028",
+       "gIBSCBS": {
+        "vBC": "1200.00",
+        "gIBSUF": {
+         "pIBSUF": "0.05",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.02"
+         },
+         "vIBSUF": "0.24"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.05",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.02"
+         },
+         "vIBSMun": "0.24"
+        },
+        "vIBS": "0.48",
+        "gCBS": {
+         "pCBS": "8.80",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "3.52"
+         },
+         "vCBS": "42.24"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 8,80%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+        "ibsUF": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+        "ibsMun": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota."
+       }
+      }
+     }
+    },
+    {
+     "nObj": 2,
+     "estadoItem": "CALCULO_SIMULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "12.00",
+        "gIBSUF": {
+         "pIBSUF": "0.05",
+         "vIBSUF": "0.01"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.05",
+         "vIBSMun": "0.01"
+        },
+        "vIBS": "0.02",
+        "gCBS": {
+         "pCBS": "8.80",
+         "vCBS": "1.06"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 12,00, com alíquota de 8,80%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 12,00, com alíquota de 0,05%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 12,00, com alíquota de 0,05%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "1212.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.25"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.25"
+       },
+       "vIBS": "0.50",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "43.30",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "erro_2026_dois_erros": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "99999999",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": -1.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=VAL-013",
+       "title": "Valor deve ser positivo ou zero",
+       "code": "VAL-013",
+       "pointer": "#/itens/0/baseCalculo",
+       "detail": "Campo 'baseCalculo' deve ser maior ou igual a 0, recebido: '-1.0'"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2026_base_100.00_SP": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 3550308,
+   "uf": "SP",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "100.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.10"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.10",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.90"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "100.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.10"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.10",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.90",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2026_base_100.00_BA": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 2927408,
+   "uf": "BA",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "100.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.10"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.10",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.90"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "100.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.10"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.10",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.90",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2026_itens_2_e_1": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 2,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 5.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    },
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 14.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "14.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.01"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.01",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.13"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    },
+    {
+     "nObj": 2,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "5.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.00"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.00",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.04"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 5,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 5,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 5,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "19.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.01"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.01",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.17",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2026_itens_1_e_3": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 5.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    },
+    {
+     "numero": 3,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 14.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "5.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.00"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.00",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.04"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 5,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 5,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 5,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    },
+    {
+     "nObj": 3,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "14.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.01"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.01",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.13"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "19.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.01"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.01",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.17",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2026_base_100.00_7KG": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 7,
+     "unidade": "KG"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "100.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.10"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.10",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.90"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "100.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.10"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.10",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.90",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2026_base_10.005": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 10.005,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=VAL-010",
+       "title": "Quantidade de dígitos inválida",
+       "code": "VAL-010",
+       "pointer": "#/itens/0/baseCalculo",
+       "detail": "Campo 'baseCalculo' valor númerico fora do limite (<13 dígito>.<2 dígitos> esperar), recebido: '10.005'"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2027_cbs_8.8765": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8765,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULO_SIMULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "100.00",
+        "gIBSUF": {
+         "pIBSUF": "0.05",
+         "vIBSUF": "0.05"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.05",
+         "vIBSMun": "0.05"
+        },
+        "vIBS": "0.10",
+        "gCBS": {
+         "pCBS": "8.8765",
+         "vCBS": "8.88"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 8,8765%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,05%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,05%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "100.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.05"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.05"
+       },
+       "vIBS": "0.10",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "8.88",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2027_cbs_8.8765_base_1000": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 1000.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8765,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULO_SIMULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "1000.00",
+        "gIBSUF": {
+         "pIBSUF": "0.05",
+         "vIBSUF": "0.50"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.05",
+         "vIBSMun": "0.50"
+        },
+        "vIBS": "1.00",
+        "gCBS": {
+         "pCBS": "8.8765",
+         "vCBS": "88.76"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 1.000,00, com alíquota de 8,8765%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 1.000,00, com alíquota de 0,05%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 1.000,00, com alíquota de 0,05%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "1000.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.50"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.50"
+       },
+       "vIBS": "1.00",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "88.76",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "erro_2027_so_cbs": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-037",
+       "title": "Alíquotas nominais não informadas",
+       "code": "REG-037",
+       "pointer": "#/itens/0/aliquotasNominais",
+       "detail": "As alíquotas nominais (os três campos cbs, ibsEstadual e ibsMunicipal) devem ser informadas para operações com fato gerador a partir de 01/01/2027"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "erro_2026_sem_base": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-025",
+       "title": "Base de cálculo não informada",
+       "code": "REG-025",
+       "pointer": "#/itens/0/baseCalculo",
+       "detail": "A base de cálculo de CBS e IBS deve ser informada quando o grupo do Imposto Seletivo não é informado"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2026_municipio_9999999": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 9999999,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 422,
+  "saida": {
+   "detail": "O cálculo contém 1 erro(s).",
+   "instance": "/api/calculadora/observabilidade/regime-geral",
+   "status": 422,
+   "title": "Erros no processamento do cálculo",
+   "type": "about:blank",
+   "timestamp": "2026-12-28T13:58:10.053661314Z",
+   "errors": [
+    {
+     "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-018",
+     "title": "Município não pertencente à UF",
+     "code": "REG-018",
+     "pointer": "#/itens/-1",
+     "detail": "Município de código 9999999 não pertence à UF de sigla RS"
+    }
+   ]
+  }
+ },
+ "2026_municipio_RS_uf_SP": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "SP",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 422,
+  "saida": {
+   "detail": "O cálculo contém 1 erro(s).",
+   "instance": "/api/calculadora/observabilidade/regime-geral",
+   "status": 422,
+   "title": "Erros no processamento do cálculo",
+   "type": "about:blank",
+   "timestamp": "2026-12-28T13:58:10.097726664Z",
+   "errors": [
+    {
+     "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-018",
+     "title": "Município não pertencente à UF",
+     "code": "REG-018",
+     "pointer": "#/itens/-1",
+     "detail": "Município de código 4314902 não pertence à UF de sigla SP"
+    }
+   ]
+  }
+ },
+ "2026_fim_manha": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-12-31T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "100.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "0.10"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "0.10",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "0.90"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 100,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "100.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "0.10"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "0.10",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "0.90",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "erro_ncm_inexistente_2": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "12345678",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-002",
+       "title": "NCM não encontrada",
+       "code": "REG-002",
+       "pointer": "#/itens/0/ncm",
+       "detail": "NCM de código 12345678 não encontrada para a data 2026-06-10"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "erro_ncm_nao_vinculada_2": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "200",
+     "cClassTrib": "200003",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-011",
+       "title": "NCM não vinculada",
+       "code": "REG-011",
+       "pointer": "#/itens/0/ncm",
+       "detail": "NCM de código 84713012 não vinculada à Classificação Tributária de código 200003 (CBS e IBS)"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "erro_2026_ncm_inexistente_com_nominais": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "99999999",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-002",
+       "title": "NCM não encontrada",
+       "code": "REG-002",
+       "pointer": "#/itens/0/ncm",
+       "detail": "NCM de código 99999999 não encontrada para a data 2026-06-10"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "erro_2026_base_-10.005": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": -10.005,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=VAL-010",
+       "title": "Quantidade de dígitos inválida",
+       "code": "VAL-010",
+       "pointer": "#/itens/0/baseCalculo",
+       "detail": "Campo 'baseCalculo' valor númerico fora do limite (<13 dígito>.<2 dígitos> esperar), recebido: '-10.005'"
+      },
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=VAL-013",
+       "title": "Valor deve ser positivo ou zero",
+       "code": "VAL-013",
+       "pointer": "#/itens/0/baseCalculo",
+       "detail": "Campo 'baseCalculo' deve ser maior ou igual a 0, recebido: '-10.005'"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "erro_2026_uf_SP_base_negativa": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "SP",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": -1.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 422,
+  "saida": {
+   "detail": "O cálculo contém 1 erro(s).",
+   "instance": "/api/calculadora/observabilidade/regime-geral",
+   "status": 422,
+   "title": "Erros no processamento do cálculo",
+   "type": "about:blank",
+   "timestamp": "2026-12-28T13:58:10.175255005Z",
+   "errors": [
+    {
+     "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=REG-018",
+     "title": "Município não pertencente à UF",
+     "code": "REG-018",
+     "pointer": "#/itens/-1",
+     "detail": "Município de código 4314902 não pertence à UF de sigla SP"
+    }
+   ]
+  }
+ },
+ "2026_base_13_digitos": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 1234567890123.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "000",
+       "cClassTrib": "000001",
+       "gIBSCBS": {
+        "vBC": "1234567890123.00",
+        "gIBSUF": {
+         "pIBSUF": "0.10",
+         "vIBSUF": "1234567890.12"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.00",
+         "vIBSMun": "0.00"
+        },
+        "vIBS": "1234567890.12",
+        "gCBS": {
+         "pCBS": "0.90",
+         "vCBS": "11111111011.11"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 1.234.567.890.123,00, com alíquota de 0,90%.",
+        "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 1.234.567.890.123,00, com alíquota de 0,10%.",
+        "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 1.234.567.890.123,00, com alíquota de 0,00%."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "1234567890123.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "1234567890.12"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "0.00"
+       },
+       "vIBS": "1234567890.12",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "11111111011.11",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "2026_base_14_digitos": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2026-06-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 12345678901234.0,
+     "quantidade": 1,
+     "unidade": "UN"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=VAL-010",
+       "title": "Quantidade de dígitos inválida",
+       "code": "VAL-010",
+       "pointer": "#/itens/0/baseCalculo",
+       "detail": "Campo 'baseCalculo' valor númerico fora do limite (<13 dígito>.<2 dígitos> esperar), recebido: '12345678901234.0'"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2027_cbs_8.87651": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": "84713012",
+     "cst": "000",
+     "cClassTrib": "000001",
+     "baseCalculo": 100000.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.87651,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     }
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "INCONSISTENCIA_ENTRADA",
+     "erros": [
+      {
+       "type": "http://127.0.0.1/api/calculadora/observabilidade/erros?codigo=VAL-010",
+       "title": "Quantidade de dígitos inválida",
+       "code": "VAL-010",
+       "pointer": "#/itens/0/aliquotasNominais.cbs",
+       "detail": "Campo 'aliquotasNominais.cbs' valor númerico fora do limite (<3 dígito>.<4 dígitos> esperar), recebido: '8.87651'"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "red60_2027_cbs_8.8763_base_9999999": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": null,
+     "cst": "200",
+     "cClassTrib": "200028",
+     "baseCalculo": 9999999.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8763,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     },
+     "nbs": "122011200"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULO_SIMULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "200",
+       "cClassTrib": "200028",
+       "gIBSCBS": {
+        "vBC": "9999999.00",
+        "gIBSUF": {
+         "pIBSUF": "0.05",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.02"
+         },
+         "vIBSUF": "2000.00"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.05",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.02"
+         },
+         "vIBSMun": "2000.00"
+        },
+        "vIBS": "4000.00",
+        "gCBS": {
+         "pCBS": "8.8763",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "3.5505"
+         },
+         "vCBS": "355049.96"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 9.999.999,00, com alíquota de 8,8763%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+        "ibsUF": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 9.999.999,00, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+        "ibsMun": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 9.999.999,00, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "9999999.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "2000.00"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "2000.00"
+       },
+       "vIBS": "4000.00",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "355049.96",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ },
+ "red60_2027_cbs_8.8764_base_9999999": {
+  "entrada": {
+   "id": "prova",
+   "versao": "1.0.0",
+   "dhFatoGerador": "2027-03-10T10:00:00-03:00",
+   "municipio": 4314902,
+   "uf": "RS",
+   "itens": [
+    {
+     "numero": 1,
+     "ncm": null,
+     "cst": "200",
+     "cClassTrib": "200028",
+     "baseCalculo": 9999999.0,
+     "quantidade": 1,
+     "unidade": "UN",
+     "aliquotasNominais": {
+      "cbs": 8.8764,
+      "ibsEstadual": 0.05,
+      "ibsMunicipal": 0.05
+     },
+     "nbs": "122011200"
+    }
+   ]
+  },
+  "http": 200,
+  "saida": {
+   "objetos": [
+    {
+     "nObj": 1,
+     "estadoItem": "CALCULO_SIMULADO",
+     "tribCalc": {
+      "IBSCBS": {
+       "CST": "200",
+       "cClassTrib": "200028",
+       "gIBSCBS": {
+        "vBC": "9999999.00",
+        "gIBSUF": {
+         "pIBSUF": "0.05",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.02"
+         },
+         "vIBSUF": "2000.00"
+        },
+        "gIBSMun": {
+         "pIBSMun": "0.05",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "0.02"
+         },
+         "vIBSMun": "2000.00"
+        },
+        "vIBS": "4000.00",
+        "gCBS": {
+         "pCBS": "8.8764",
+         "gRed": {
+          "pRedAliq": "60.00",
+          "pAliqEfet": "3.5506"
+         },
+         "vCBS": "355059.96"
+        }
+       },
+       "memoriaCalculo": {
+        "cbs": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 9.999.999,00, com alíquota de 8,8764%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+        "ibsUF": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 9.999.999,00, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+        "ibsMun": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 9.999.999,00, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota."
+       }
+      }
+     }
+    }
+   ],
+   "total": {
+    "tribCalc": {
+     "IBSCBSTot": {
+      "vBCIBSCBS": "9999999.00",
+      "gIBS": {
+       "gIBSUF": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSUF": "2000.00"
+       },
+       "gIBSMun": {
+        "vDif": "0.00",
+        "vDevTrib": "0.00",
+        "vIBSMun": "2000.00"
+       },
+       "vIBS": "4000.00",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gCBS": {
+       "vDif": "0.00",
+       "vDevTrib": "0.00",
+       "vCBS": "355059.96",
+       "vCredPres": "0.00",
+       "vCredPresCondSus": "0.00"
+      },
+      "gMono": {
+       "vIBSMono": "0.00",
+       "vCBSMono": "0.00",
+       "vIBSMonoReten": "0.00",
+       "vCBSMonoReten": "0.00",
+       "vIBSMonoRet": "0.00",
+       "vCBSMonoRet": "0.00"
+      }
+     }
+    }
+   }
+  }
+ }
+}

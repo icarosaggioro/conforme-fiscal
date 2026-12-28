@@ -1,0 +1,34 @@
+{
+ "origem": "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular",
+ "commit": "f1eebd7ce3157423b1a6aaca7dc1d6c3395452c4",
+ "versao": {
+  "ambiente": "offline",
+  "dataVersaoDb": "2026-11-09",
+  "descricaoVersaoApp": "1.7.2",
+  "descricaoVersaoDb": "Nova tabela de Classificações Tributárias (IT 2025.002 v.1.71), publicada em 30/10/2026.",
+  "versaoApp": "1.7.2",
+  "versaoDb": "V0073"
+ },
+ "casos": 40,
+ "lote": "lote-2026-12",
+ "gravado_em": "2026-12-28",
+ "complementa": {
+  "corpus": "prova/resultado/corpus.json",
+  "sha256": "dac2f6ed5c0c0705b9082871cbe4b6e989809e4e82ffd0bd189def3bcef8f073"
+ },
+ "estabilidade": {
+  "processos": 2,
+  "rodadas_por_processo": 2,
+  "instaveis": [],
+  "campos_volateis_ignorados": [
+   "timestamp"
+  ],
+  "ordem_dos_erros_ignorada": true,
+  "ordem_dos_erros_variou_em": [
+   "erro_2026_base_-10.005"
+  ]
+ },
+ "sha256_corpus": "415a2cedc14d4a95ac1c3a9e84086d658a6a1d5c7c7fa1674ff7ff0362c4219f",
+ "sha256_banco_local": "3b5a14ba089c9911a83f190bf9adfde3836c67f2db485445d5b2079f96c23dc3",
+ "sha256_jar_local": "e647bd47d299d4d92b8a2e2cd4e9fd70da2d90038222cc4d02dacceefdf3ee2f"
+}

@@ -154,20 +154,35 @@ def sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
-def verificar():
-    """Confere o corpus gravado, sem Java e sem rede."""
-    man = json.loads((SAIDA / "manifesto.json").read_text(encoding="utf-8"))
-    corpus = json.loads((SAIDA / "corpus.json").read_text(encoding="utf-8"))
-    falhas = [] if sha(SAIDA / "corpus.json") == man["sha256_corpus"] else ["hash do corpus"]
+def verificar_pasta(pasta):
+    """Confere um corpus gravado; devolve (casos, verificacoes, falhas)."""
+    man = json.loads((pasta / "manifesto.json").read_text(encoding="utf-8"))
+    corpus = json.loads((pasta / "corpus.json").read_text(encoding="utf-8"))
+    falhas = [] if sha(pasta / "corpus.json") == man["sha256_corpus"] else ["hash do corpus"]
     if len(corpus) != man["casos"]:
         falhas.append("quantidade de casos")
+    anterior = man.get("complementa")
+    if anterior and sha(RAIZ / anterior["corpus"]) != anterior["sha256"]:
+        falhas.append(f"corpus complementado: {anterior['corpus']}")
     total = 0
     for k, c in corpus.items():
         n, f = confere(k, c["entrada"], c["saida"])
         total += n
         falhas += f
-    print(f"casos {len(corpus)}; verificacoes {total}; falhas {falhas}")
-    return 1 if falhas else 0
+    return len(corpus), total, falhas
+
+
+def verificar():
+    """Confere o corpus original e os lotes gravados, sem Java e sem rede."""
+    pastas = [SAIDA] + sorted(m.parent for m in SAIDA.glob("lote-*/manifesto.json"))
+    ok, casos_total, total = True, 0, 0
+    for pasta in pastas:
+        n, t, falhas = verificar_pasta(pasta)
+        nome = "original" if pasta == SAIDA else pasta.name
+        print(f"{nome}: casos {n}; verificacoes {t}; falhas {falhas}")
+        ok, casos_total, total = ok and not falhas, casos_total + n, total + t
+    print(f"total: casos {casos_total}; verificacoes {total}; {'ok' if ok else 'COM FALHAS'}")
+    return 0 if ok else 1
 
 
 def main():

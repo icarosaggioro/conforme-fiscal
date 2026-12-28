@@ -1,0 +1,162 @@
+{
+ "2026_base_15.00": {
+  "questao": "QA-01",
+  "leitura": "meio-para-o-par: CBS 0.14, IBS-UF 0.02; meio-para-baixo: CBS 0.13, IBS-UF 0.01"
+ },
+ "red60_2027_cbs_8.87": {
+  "questao": "QA-03",
+  "leitura": "aliquota efetiva sem arredondar: CBS 42.58; arredondada a 2 casas: 42.60"
+ },
+ "fuso_2026_fim_-04": {
+  "questao": "QA-02",
+  "leitura": "data como escrita (2026): CALCULADO; horario de Brasilia (2027 00:30): REG-037"
+ },
+ "fuso_2027_inicio_-02": {
+  "questao": "QA-02",
+  "leitura": "data como escrita (2027): CALCULO_SIMULADO; horario de Brasilia (2026 23:30): REG-036"
+ },
+ "2026_arroz_200003": {
+  "questao": "QA-06",
+  "leitura": "item 1 do exemplo oficial, levado a 2026: a reducao de 100% vale em 2026?"
+ },
+ "2026_red60": {
+  "questao": "QA-06",
+  "leitura": "red60_2027 levado a 2026: NBS e a reducao de 60% valem em 2026?"
+ },
+ "2026_ncm_nao_vinculada": {
+  "questao": "QA-06",
+  "leitura": "item 4 do exemplo oficial, levado a 2026: REG-011 tambem em 2026?"
+ },
+ "erro_2027_base_negativa": {
+  "questao": "QA-06",
+  "leitura": "erro_base_negativa levado a 2027: VAL-013 tambem em 2027?"
+ },
+ "erro_2027_ncm_inexistente": {
+  "questao": "QA-06",
+  "leitura": "erro_ncm_inexistente levado a 2027: REG-002 tambem em 2027?"
+ },
+ "erro_2027_cst_invalido": {
+  "questao": "QA-06",
+  "leitura": "erro_cst_invalido levado a 2027: REG-004 tambem em 2027?"
+ },
+ "2025_fim": {
+  "questao": "QA-10",
+  "leitura": "antes de 2026: o que volta?"
+ },
+ "2026_inicio": {
+  "questao": "QA-10",
+  "leitura": "primeiro instante de 2026: CALCULADO como no resto de 2026?"
+ },
+ "2028_com_nominais": {
+  "questao": "QA-10",
+  "leitura": "depois de 2027, com aliquotas informadas"
+ },
+ "2028_sem_nominais": {
+  "questao": "QA-10",
+  "leitura": "depois de 2027, sem aliquotas informadas"
+ },
+ "2026_itens_5_e_14": {
+  "questao": "QA-14",
+  "leitura": "2026_base_5.00 e 2026_base_14.00 juntos: cada item igual ao gravado sozinho?"
+ },
+ "2027_red60_e_12": {
+  "questao": "QA-14",
+  "leitura": "red60_2027 e 2027_base_12.00 juntos: cada item igual ao gravado sozinho?"
+ },
+ "erro_2026_dois_erros": {
+  "questao": "QA-04",
+  "leitura": "base negativa e NCM inexistente no mesmo item: um erro, os dois, qual ordem?"
+ },
+ "2026_base_100.00_SP": {
+  "questao": "QA-05",
+  "leitura": "2026_base_100.00 em Sao Paulo: igual a Porto Alegre?"
+ },
+ "2026_base_100.00_BA": {
+  "questao": "QA-05",
+  "leitura": "2026_base_100.00 em Salvador: igual a Porto Alegre?"
+ },
+ "2026_itens_2_e_1": {
+  "questao": "QA-13",
+  "leitura": "itens fora de ordem: a resposta segue o numero ou a posicao?"
+ },
+ "2026_itens_1_e_3": {
+  "questao": "QA-13",
+  "leitura": "numeracao com lacuna: aceita? nObj repete o numero?"
+ },
+ "2026_base_100.00_7KG": {
+  "questao": "QA-16",
+  "leitura": "2026_base_100.00 com outra quantidade e unidade: muda CBS ou IBS?"
+ },
+ "2026_base_10.005": {
+  "questao": "QA-11",
+  "leitura": "base com 3 casas: recusa, arredonda ou usa como esta?"
+ },
+ "2027_cbs_8.8765": {
+  "questao": "QA-11",
+  "leitura": "aliquota com 4 casas: recusa, arredonda ou usa como esta? Com base 100 as leituras coincidem (8.88); veja 2027_cbs_8.8765_base_1000"
+ },
+ "2027_cbs_8.8765_base_1000": {
+  "questao": "QA-11",
+  "leitura": "aliquota usada como esta: 88.765, meio-para-o-par 88.76, meio-para-cima 88.77; arredondada a 2 casas (8.88): 88.80"
+ },
+ "erro_2027_so_cbs": {
+  "questao": "QA-12",
+  "leitura": "aliquotas informadas incompletas: qual erro?"
+ },
+ "erro_2026_sem_base": {
+  "questao": "QA-12",
+  "leitura": "item sem baseCalculo: qual erro?"
+ },
+ "2026_municipio_9999999": {
+  "questao": "QA-15",
+  "leitura": "municipio inexistente: aceita ou recusa?"
+ },
+ "2026_municipio_RS_uf_SP": {
+  "questao": "QA-15",
+  "leitura": "municipio de Porto Alegre com UF SP: aceita ou recusa?"
+ },
+ "2026_fim_manha": {
+  "questao": "PAR-DATA",
+  "leitura": "separa 'data lida em UTC' (continua 2026: CALCULADO) de '2027 comeca um dia antes' (ja seria 2027: REG-037)"
+ },
+ "erro_ncm_inexistente_2": {
+  "questao": "PAR-NCM",
+  "leitura": "segundo NCM recusado (12345678 nao existe no banco): separa 'pular a checagem de NCM' de 'aceitar 99999999'"
+ },
+ "erro_ncm_nao_vinculada_2": {
+  "questao": "PAR-VINCULO",
+  "leitura": "segundo vinculo recusado (NCM 84713012 fora da lista do 200003): separa 'pular a checagem de vinculo' de 'aceitar 02013000 com 200035'"
+ },
+ "erro_2026_ncm_inexistente_com_nominais": {
+  "questao": "QA-17",
+  "leitura": "REG-002 e REG-036 juntos: os dois, ou qual vence?"
+ },
+ "erro_2026_base_-10.005": {
+  "questao": "QA-17",
+  "leitura": "VAL-013 e VAL-010 juntos: os dois, ou qual vence?"
+ },
+ "erro_2026_uf_SP_base_negativa": {
+  "questao": "QA-17",
+  "leitura": "REG-018 (nota inteira) e VAL-013 (item) juntos: qual volta, e com que status HTTP?"
+ },
+ "2026_base_13_digitos": {
+  "questao": "QA-19",
+  "leitura": "13 digitos antes do ponto: o limite da mensagem do VAL-010, deve ser aceito"
+ },
+ "2026_base_14_digitos": {
+  "questao": "QA-19",
+  "leitura": "14 digitos antes do ponto: deve ser recusado (VAL-010)?"
+ },
+ "2027_cbs_8.87651": {
+  "questao": "QA-19",
+  "leitura": "aliquota com 5 casas, base 100000: usada como veio da 8876.51; cortada em 4 casas, 8876.50; ou recusada"
+ },
+ "red60_2027_cbs_8.8763_base_9999999": {
+  "questao": "QA-19",
+  "leitura": "aliquota reduzida 3.55052 (5 casas): sem arredondar da 355051.96; a 4 casas (3.5505) da 355049.96; a 3 casas (3.551) da 355099.96; a 2 casas (3.55) da 354999.96"
+ },
+ "red60_2027_cbs_8.8764_base_9999999": {
+  "questao": "QA-19",
+  "leitura": "aliquota reduzida 3.55056: arredondada a 4 casas (3.5506) da 355059.96; cortada a 4 casas (3.5505) da 355049.96"
+ }
+}
